@@ -1,0 +1,7 @@
+# Large or generated files: fetched by scripts/fetch_artifacts.sh
+/compiled_artifacts
+benchmark_results.json
+*.mp4
+*.webm
+__pycache__/
+*.pyc

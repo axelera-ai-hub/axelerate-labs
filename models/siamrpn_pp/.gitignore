@@ -1,0 +1,12 @@
+# fetched / generated, never committed (no trailing slash: these may be symlinks)
+/compiled_artifacts
+/media
+/runs
+/.venv*
+benchmark_results.json
+__pycache__/
+*.pyc
+*.onnx
+*.pth
+*.mp4
+*.csv

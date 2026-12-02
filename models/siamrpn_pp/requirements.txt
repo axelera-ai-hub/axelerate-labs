@@ -1,0 +1,8 @@
+# Runtime: pipeline.py, benchmark.py and model.py (int8 on Metis). model.py uses no ONNX Runtime or PyTorch.
+# Installs into an empty venv:  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# The Metis driver (metis-dkms) is a system package and is installed separately.
+--extra-index-url https://software.axelera.ai/artifactory/api/pypi/axelera-pypi/simple
+axelera-rt==1.9.0
+numpy>=1.26,<3
+opencv-python>=4.8,<5
+pillow>=10
