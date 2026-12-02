@@ -1,7 +1,7 @@
 <img width="3762" height="1672" alt="Axelerate_labs" src="https://github.com/user-attachments/assets/0ec24999-60f5-4c8b-b26f-b58ba1d03907" />
 
-> ⚠️ **Experimental reference implementations of models.** Axelerate Labs provides reference
-> implementations as-is to demonstrate model performance on the Axelera AIPU. It is not part of an
+> ⚠️ **Experimental reference implementations of models.** Axelerate Labs provides model 
+> implementations that enable model evaluation and demonstration on Axelera hardware. It is not part of an
 > Axelera product, and is not officially supported, and carries no warranty or maintenance
 > guarantees. APIs, packages, and behavior may change or break without notice. Use it as a
 > starting point and reference for your own model and application development.
