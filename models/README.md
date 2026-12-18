@@ -5,6 +5,7 @@ Every one follows the same layout, so once you know one, you know them all.
 
 | Model | Task | Directory |
 |---|---|---|
+| ADNet-R18 | Lane detection | [adnet/](adnet/) |
 | DINOv3 ViT-S/16, ViT-B/16 | Image features: CLS embedding and dense patch features | [dinov3/](dinov3/) |
 | MixFormerV2 | Single-object tracking | [mixformerv2/](mixformerv2/) |
 | OSTrack | Single-object tracking | [ostrack/](ostrack/) |
@@ -21,10 +22,23 @@ All performance numbers in the model READMEs come from the same host and card, u
 | Driver / firmware | `metis-dkms` 1.7.16, flashed firmware 1.8.0, board controller 7.4 |
 | SDK | Voyager SDK 1.9.0 (`axelera-rt==1.9.0`, `axelera-devkit==1.9.0`) |
 
+ADNet-R18 was measured on another host with the same card and SDK (Intel Core i9-14900, Ubuntu 24.04); its README names it.
+
 ## Layout of a model directory
+
+Every model is split by accelerator, even when only one accelerator exists:
 
 ```
 <model>/
+├── README.md            # index: one paragraph, one row per accelerator folder (no accuracy)
+├── metis/               # the model for Metis (tree below)
+└── europa/              # the model for Europa, when there is one
+```
+
+Nothing else goes in `<model>/`. Each accelerator folder holds:
+
+```
+<model>/<accelerator>/
 ├── README.md            # what the user sees first (structure below)
 ├── IMPLEMENTATION.md    # how it works: host/device split, data flow, host-side processing
 ├── requirements.txt     # everything needed to RUN, installs into an empty venv (incl. axelera-rt)
@@ -36,6 +50,7 @@ All performance numbers in the model READMEs come from the same host and card, u
 ```
 
 Models can have extra helper modules, but `model.py`, `pipeline.py` and `benchmark.py` are always the entry points.
+Models added before the accelerator split still use the flat `<model>/` layout until they are moved.
 
 ### README.md structure
 

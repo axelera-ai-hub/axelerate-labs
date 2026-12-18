@@ -1,0 +1,19 @@
+# Large or generated files: fetched by scripts/fetch_artifacts.sh or produced by runs
+/compiled_artifacts
+media/
+benchmark_results.json
+*.mp4
+*.webm
+*.avi
+*.log
+__pycache__/
+*.pyc
+.venv/
+*.pt
+*.pth
+*.onnx
+*.npz
+*.tar.gz
+/assets/*
+!/assets/*.gif
+.pkl_memoize_py3/

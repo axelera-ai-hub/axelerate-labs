@@ -1,0 +1,11 @@
+# Runtime only: pipeline.py, benchmark.py and model.py. Install into an empty venv:
+#   pip install -r requirements.txt
+# axelera-rt is on the Axelera package index; torch and torchvision CPU wheels on the PyTorch index.
+# torch runs the three small host steps as TorchScript, which run without holding the Python GIL.
+--extra-index-url https://software.axelera.ai/artifactory/api/pypi/axelera-pypi/simple
+--extra-index-url https://download.pytorch.org/whl/cpu
+axelera-rt==1.9.0
+torch==2.9.1
+torchvision==0.24.1
+numpy>=1.26,<3
+opencv-python>=4.8,<5

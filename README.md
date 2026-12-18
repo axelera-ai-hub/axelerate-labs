@@ -19,9 +19,10 @@ This repository offers models on top of what Voyager SDK offers in the Model Zoo
 
 ## Models
 
-| [![DINOv3](models/dinov3/assets/thumbnail.png)](models/dinov3/README.md)<br>[**DINOv3**](models/dinov3/README.md) · **image features** | [![MixFormerV2](models/mixformerv2/assets/thumbnail.gif)](models/mixformerv2/README.md)<br>[**MixFormerV2**](models/mixformerv2/README.md) · **single-object tracking** | [![OSTrack](models/ostrack/assets/thumbnail.gif)](models/ostrack/README.md)<br>[**OSTrack**](models/ostrack/README.md) · **single-object tracking** |
+| [![ADNet](models/adnet/metis/assets/thumbnail.gif)](models/adnet/README.md)<br>[**ADNet**](models/adnet/README.md) · **lane detection** | [![DINOv3](models/dinov3/assets/thumbnail.png)](models/dinov3/README.md)<br>[**DINOv3**](models/dinov3/README.md) · **image features** | [![MixFormerV2](models/mixformerv2/assets/thumbnail.gif)](models/mixformerv2/README.md)<br>[**MixFormerV2**](models/mixformerv2/README.md) · **single-object tracking** |
 |:---:|:---:|:---:|
-| [![SiamRPN++](models/siamrpn_pp/assets/thumbnail.gif)](models/siamrpn_pp/README.md)<br>[**SiamRPN++**](models/siamrpn_pp/README.md) · **single-object tracking** | [![SuperPoint](models/superpoint/assets/thumbnail.gif)](models/superpoint/README.md)<br>[**SuperPoint**](models/superpoint/README.md) · **keypoint tracking** | [![ViTPose-B](models/vitpose/assets/thumbnail.gif)](models/vitpose/README.md)<br>[**ViTPose-B**](models/vitpose/README.md) · **human pose** |
+| [![OSTrack](models/ostrack/assets/thumbnail.gif)](models/ostrack/README.md)<br>[**OSTrack**](models/ostrack/README.md) · **single-object tracking** | [![SiamRPN++](models/siamrpn_pp/assets/thumbnail.gif)](models/siamrpn_pp/README.md)<br>[**SiamRPN++**](models/siamrpn_pp/README.md) · **single-object tracking** | [![SuperPoint](models/superpoint/assets/thumbnail.gif)](models/superpoint/README.md)<br>[**SuperPoint**](models/superpoint/README.md) · **keypoint tracking** |
+| [![ViTPose-B](models/vitpose/assets/thumbnail.gif)](models/vitpose/README.md)<br>[**ViTPose-B**](models/vitpose/README.md) · **human pose** |   |   |
 
 All models run on Axelera hardware with the Voyager SDK. See [models/](models/README.md) for the shared layout and the benchmark setup.
 
